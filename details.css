@@ -1,0 +1,174 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 650px;
+  gap: 25px;
+}
+
+.sideBar{
+  position: fixed;
+  height: 100%;
+  width: 30px;
+  left: 5px;
+  top: 15px;
+  display: none;
+}
+.sideBar img{
+  cursor: pointer;
+  z-index: 50;
+}
+
+.describtion{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  height: 400px;
+}
+
+.returnMenu{
+  display: none;
+  position: absolute;
+  top: 15px;
+  left: 0;
+  cursor: pointer;
+}
+
+h2,
+h3,
+.pa{
+  margin-top: -10px;
+}
+
+p{
+ font-size: 1.2rem;
+}
+
+@media ( max-width: 720px){
+  .describtion{
+    display: none;
+  }
+
+  .view-describtion{
+    text-align: center;
+    display: initial;
+    position: absolute;
+    top: 130px;
+    left: -5px;
+    z-index: 100;
+  }
+
+  .sideBar{
+    display: initial;
+  }
+
+  .opened{
+    display: none;
+  }
+
+  .closeTab{
+    display: initial;
+  }
+
+  .tabOpened{
+    transition: all 0.5s ease-in-out;
+    width: 440px;
+    background-color: rgba(155, 149, 149, 0.9);
+  }
+
+  .tabClose{
+    transition: all 0.5s ease-in-out;
+    width: 30px;
+    background-color: none;
+  }
+}
+
+@media (max-width: 320px){
+  h1{
+    font-size: 1.7rem;
+    margin-left: -28px;
+  }
+  h2{
+    font-size: 1.5rem;
+    margin-left: -28px;
+  }
+  h3{
+    font-size: 1.4rem;
+    margin-left: -28px;
+  }
+  p{
+    font-size: 1.1rem;
+    margin-left: -30px;
+  }
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  height: 400px;
+  padding: 15px 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(155, 149, 149, 0.7);
+}
+
+form{
+  height: 250px;
+  display: grid;
+  grid-template-columns: 300px;
+  align-items: center;
+}
+
+.nav_button{
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+input,
+button{
+  padding: 13px 15px;
+  border-radius: 5px;
+  border: 1px solid black;
+  outline-color: green;
+  font-size: 15px;
+}
+
+.red{
+  border-color: red;
+}
+
+button{
+  outline: none;
+  cursor: pointer;
+  background-color: darkred;
+  color: white;
+  border: none;
+  width: 150px;
+}
+
+.detail:hover{
+  background-color: green;
+}
+
+.detail{
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+}
+
+.save{
+  background-color: green;
+}
+
+.notfill{
+  background-color: red;
+}
